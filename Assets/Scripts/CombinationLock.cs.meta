@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4296085d5062c3b49a4f0aa2dcda6133
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - lockObject: {instanceID: 0}
+  - chestLid: {instanceID: 0}
+  - wrongCodeSound: {fileID: 8300000, guid: 93c91413ef461314d855f740c703e784, type: 3}
+  - feedbackText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

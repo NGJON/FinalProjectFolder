@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/GameScene.unity
+    guid: c1611b525ffa4c84199bb1a55042243c
+  - enabled: 1
+    path: Assets/Scenes/GameEnd.unity
+    guid: e86e511ac84af12478bc687d77547f72
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 2bdf01432e778db419e0abc6dc9ca119,
+      type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: 35e6d4b4bc337ec4db631deed2d504bc,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 48feb94ce2419c5418927a588bf64dc3,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 16e9eaf5ffffa6d46a3b9b4b514c079f,
+      type: 2}
